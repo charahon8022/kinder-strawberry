@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kinder Strawberry Moment｜學生作品概念</title>
+<style>
+:root{--red:#e30613;--pink:#ff5f86;--cream:#fff8ee;--ink:#252525}*{box-sizing:border-box}body{margin:0;padding:24px;background:#fff1f3;font-family:Arial,"Noto Sans TC",sans-serif;color:var(--ink)}.app{max-width:900px;margin:auto;background:var(--cream);border-radius:24px;overflow:hidden;box-shadow:0 14px 45px rgba(110,0,10,.13)}.hero{background:linear-gradient(135deg,#e30613,#ff4775);color:#fff;padding:38px 24px 60px;text-align:center}.berry{font-size:44px}.hero h1{font-size:clamp(27px,6vw,48px);margin:8px 0}.hero p{max-width:640px;margin:8px auto;line-height:1.6}.tag{display:inline-block;background:#fff;color:#d90013;padding:8px 15px;border-radius:999px;font-weight:800}.wrap{padding:24px}.gifts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:-58px 0 25px}.gift{background:#fff;border-radius:18px;padding:20px 12px;text-align:center;box-shadow:0 8px 24px rgba(70,0,0,.12)}.ico{font-size:38px}.gift strong{display:block;color:#d90013;font-size:18px;margin:7px 0}.q{background:#fff;border:1px solid #f2ded8;border-radius:17px;padding:20px;margin:13px 0}.q legend,.q>label:first-child{font-weight:800;display:block;margin-bottom:12px}.opts{display:grid;gap:9px}.opts label{display:flex;gap:9px;align-items:center;background:#fff7f4;padding:10px;border-radius:10px;cursor:pointer}.opts input{accent-color:#e30613}select,input[type=email]{width:100%;padding:12px;border:1px solid #d7c7c3;border-radius:10px;font-size:16px;background:#fff}.submit{width:100%;border:0;background:#e30613;color:#fff;padding:15px;border-radius:999px;font-size:18px;font-weight:800;cursor:pointer}.submit:hover{background:#bc0010}.note{text-align:center;color:#73615e;font-size:12px;line-height:1.5;margin:14px}.done{display:none;text-align:center;padding:55px 24px;background:#fff}.done h2{color:#e30613;font-size:30px}.again{border:2px solid #e30613;background:#fff;color:#e30613;border-radius:999px;padding:11px 20px;font-weight:800;cursor:pointer}.error{display:none;background:#fff0f1;color:#a8000d;border-radius:10px;padding:10px;margin-bottom:12px;font-weight:700}@media(max-width:650px){body{padding:0}.app{border-radius:0}.gifts{grid-template-columns:1fr;margin-top:-42px}.wrap{padding:15px}}
+</style>
+</head>
+<body>
+<div class="app">
+<section class="hero"><div class="berry">🍓</div><div class="tag">NEW · STRAWBERRY LIMITED</div><h1>Kinder Strawberry Moment</h1><p>全新草莓滋味登場！完成限定小問卷，即可模擬獲得 1 次抽獎機會，讓你的 Kinder Moment 多一點草莓甜蜜。</p></section>
+<main class="wrap" id="formArea">
+<div class="gifts"><div class="gift"><div class="ico">👜</div><strong>草莓限定帆布袋</strong><small>50 名</small></div><div class="gift"><div class="ico">🥤</div><strong>品牌隨行杯</strong><small>100 名</small></div><div class="gift"><div class="ico">🎁</div><strong>Kinder 零食禮盒</strong><small>30 名</small></div></div>
+<form id="survey"><div class="error" id="error"></div>
+<fieldset class="q"><legend>1. 你最喜歡 Kinder 的哪一點？</legend><div class="opts"><label><input required type="radio" name="love">巧克力口感</label><label><input type="radio" name="love">牛奶內餡</label><label><input type="radio" name="love">包裝設計</label><label><input type="radio" name="love">品牌形象</label></div></fieldset>
+<fieldset class="q"><legend>2. 看到全新草莓口味，你最想嘗試的原因是？</legend><div class="opts"><label><input required type="radio" name="reason">喜歡草莓口味</label><label><input type="radio" name="reason">對限定新品感興趣</label><label><input type="radio" name="reason">喜歡 Kinder</label><label><input type="radio" name="reason">包裝吸引我</label></div></fieldset>
+<fieldset class="q"><legend>3. 你最想抽中哪款限定好禮？</legend><div class="opts"><label><input required type="radio" name="gift">👜 草莓限定帆布袋（50 名）</label><label><input type="radio" name="gift">🥤 品牌隨行杯（100 名）</label><label><input type="radio" name="gift">🎁 Kinder 零食禮盒（30 名）</label></div></fieldset>
+<div class="q"><label for="intent">4. 如果 Kinder 草莓口味推出，你的購買意願是？</label><select id="intent" required><option value="">請選擇</option><option>⭐⭐⭐⭐⭐ 非常想買</option><option>⭐⭐⭐⭐ 有興趣</option><option>⭐⭐⭐ 可能會試</option><option>⭐⭐ 興趣不大</option><option>⭐ 不會購買</option></select></div>
+<div class="q"><label for="email">5. Email（模擬得獎通知）</label><input id="email" type="email" required placeholder="name@example.com"></div>
+<button class="submit" type="submit">🍓 完成問卷・立即參加抽獎</button>
+<p class="note">學生作品概念展示。此頁為互動原型，不代表 Kinder 官方活動，亦不會實際儲存 Email、登記抽獎或發放獎品。</p>
+</form></main>
+<section class="done" id="done"><div style="font-size:55px">🎉🍓</div><h2>參加成功！</h2><p>謝謝你完成 Kinder Strawberry Moment 問卷。</p><p><strong>你的模擬抽獎資格已完成。</strong></p><button class="again" id="again" type="button">再看一次問卷</button></section>
+</div>
+<script>
+const form=document.getElementById('survey'),area=document.getElementById('formArea'),done=document.getElementById('done'),error=document.getElementById('error');
+form.addEventListener('submit',e=>{e.preventDefault();if(!form.checkValidity()){error.textContent='請完成所有題目，並確認 Email 格式正確。';error.style.display='block';form.reportValidity();return}error.style.display='none';area.style.display='none';done.style.display='block';window.scrollTo({top:0,behavior:'smooth'})});
+document.getElementById('again').addEventListener('click',()=>{form.reset();done.style.display='none';area.style.display='block'});
+</script>
+</body>
+</html>
